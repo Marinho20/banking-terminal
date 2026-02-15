@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Jack",
+        "balance": 0,
+        "prefered_currency": "EUR",
+        "role": "user"
+    },
+    {
+        "id": 2,
+        "name": "Admin",
+        "balance": 0,
+        "prefered_currency": "EUR",
+        "role": "admin"
+    }
+]
