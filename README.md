@@ -27,8 +27,6 @@ This project demonstrates **object-oriented design**, separation of concerns, an
 
 ## Installation
 
-1. Clone the repository:
+1. download the Transactions folder
+2. open and run the main.py file
 
-```bash
-git clone https://github.com/<your-username>/banking-cli.git
-cd banking-cli
